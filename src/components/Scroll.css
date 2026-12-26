@@ -1,0 +1,96 @@
+.Scroller {
+  width: 95%;
+  height: 30%;
+  /* background-color: rgb(19, 133, 240); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  gap: 1rem;
+  padding-left: 6px;
+
+  &:hover {
+    background-color: #afafaf36;
+
+    .hover1 {
+      display: flex;
+      width: 60%;
+      font-size: 20px;
+      color: rgb(209, 208, 208);
+    }
+  }
+}
+
+.Scroller1 {
+  width: 55px;
+  height: 55px;
+  border-radius: 55px;
+
+  img {
+    width: 55px;
+    height: 55px;
+    border-radius: 55px;
+  }
+}
+
+.Scroller2 {
+  width: 88%;
+  display: flex;
+  /* align-items: center; */
+  flex-direction: column;
+  line-height: 1.5;
+
+  span {
+    font-size: 15px;
+    color: white;
+  }
+
+  .go {
+    color: rgb(156, 156, 156);
+  }
+}
+
+.Scroller3 {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  line-height: 2;
+
+  p {
+    font-size: 15px;
+    color: white;
+  }
+}
+
+.pinHolder {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  /* background-color: pink; */
+}
+
+.pinHold {
+  width: 60%;
+  /* background-color: blue; */
+  color: grey;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.it {
+  width: 30px;
+  height: 30px;
+  border-radius: 30px;
+  background-color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hover1 {
+  width: 30%;
+  display: none;
+}

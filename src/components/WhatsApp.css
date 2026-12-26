@@ -1,0 +1,243 @@
+section {
+  width: 100%;
+  height: 100vh;
+  /* background-color: purple; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.appWrapper {
+  width: 100%;
+  height: 100vh;
+  /* background-color: yellow; */
+  display: flex;
+}
+
+.appWrapper .appleft {
+  width: 6%;
+  height: 98.5vh;
+  background-color: #1d1f1f;
+  border-right: 0.3px solid #343636;
+  display: flex;
+  padding: 5px;
+  justify-content: center;
+}
+
+.appWrapper .appmiddle {
+  width: 30%;
+  height: 100vh;
+  background-color: #161717;
+  border-right: 0.3px solid #343636;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  /* overflow-y: scroll; */
+}
+
+.appWrapper .appmiddle .headerHolder {
+  width: 90%;
+  /* height: 10%; */
+  /* background-color: indianred; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px;
+}
+
+.appWrapper .appmiddle .headerHolder h3 {
+  color: white;
+  padding: 6px;
+  width: 26%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.appWrapper .appmiddle .headerHolder .header {
+  width: 20%;
+  height: 10%;
+  /* background-color: blue; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding: 6px; */
+  color: white;
+  gap: 20px;
+  padding: 4px;
+}
+
+.appWrapper .appmiddle .headerHolder .header span {
+  color: black;
+  width: 35px;
+  height: 35px;
+  border-radius: 35px;
+  background-color: #21c063;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: lighter;
+  font-size: 25px;
+  border: none;
+}
+
+.appWrapper .appmiddle .search {
+  width: 100%;
+  height: 9.5%;
+  /* background-color: gray; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.appWrapper .appmiddle .search1 {
+  width: 93.5%;
+  height: 70%;
+  background-color: #2d2e2e;
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  border-radius: 20px;
+  border: none;
+  gap: 3px;
+  padding-left: 4px;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: white;
+}
+
+.appWrapper .appmiddle .search img {
+  width: 8/0%;
+  height: 55%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.appWrapper .appmiddle .search {
+  font-size: 14px;
+  color: #a9aaaa;
+}
+
+.appWrapper .appmiddle .btnholder {
+  width: 90%;
+  height: 10%;
+  /* background-color: purple; */
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+  gap: 5px;
+}
+
+.appWrapper .appmiddle .btnholder .btn1 {
+  width: 13%;
+  height: 53%;
+  background-color: #103529;
+  border: 0.5px solid #2e2e2e;
+  border-radius: 15px;
+  color: #fbfde8;
+}
+
+.appWrapper .appmiddle .btnholder .btn2,
+.btn3 {
+  width: 30%;
+  height: 53%;
+  background-color: #161717;
+  border: 0.5px solid #2e2e2e;
+  border-radius: 15px;
+  color: #a9aaaa;
+  font-weight: bold;
+}
+
+.appWrapper .appmiddle .btnholder .btn4 {
+  width: 11%;
+  height: 51%;
+  background-color: #161717;
+  border: 0.5px solid #2e2e2e;
+  border-radius: 16px;
+  color: #a9aaaa;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.appWrapper .appmiddle .scrollholder {
+  width: 100%;
+  height: 100%;
+  /* background-color: yellow; */
+  color: #a9aaaa;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* justify-content: center; */
+  gap: 1rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #373838 transparent;
+  cursor: pointer;
+}
+
+.appWrapper .appmiddle .scrollholder .scroll1 {
+  width: 90%;
+  height: 30%;
+  /* background-color: purple; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: none;
+
+  &:hover {
+    background-color: #afafaf36;
+  }
+}
+
+.appWrapper .appmiddle .scrollholder .scrol2 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.appWrapper .appmiddle .scrollholder .scrol2 img {
+  width: 15%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.appWrapper .appmiddle .scrollholder .scrol3 {
+  width: 50%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 13px;
+}
+
+.appWrapper .appmiddle .hover9 {
+  width: 100%;
+  height: max-content;
+  /* background-color: purple; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.appWrapper .appright {
+  width: 64%;
+  height: 100vh;
+  background-color: #1d1f1f;
+}

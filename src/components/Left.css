@@ -1,0 +1,86 @@
+.what_wrapper {
+  width: 95%;
+  height: 100%;
+  /* background-color: magenta; */
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+}
+
+.what_holder {
+  width: 100%;
+  height: 50%;
+  /* background-color: orange; */
+  display: flex;
+  padding-top: 3px;
+  align-items: center;
+  flex-direction: column;
+  /* gap: 0.3rem; */
+}
+
+.mess_hold {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  color: #cccbcb;
+  /* background-color: blue; */
+
+  &:hover {
+    background-color: #444;
+    transition: all 0.3 ease;
+    color: white;
+  }
+}
+
+.mess {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  background-color: #201f1f70;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  color: #cccbcb;
+
+  &:hover {
+    background-color: #444;
+    transition: all 0.3 ease;
+    color: white;
+  }
+}
+
+.meta_ai {
+  width: 70%;
+  height: 30%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  border-top: 1px solid rgb(131, 130, 130);
+  cursor: pointer;
+
+  img {
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.holder {
+  width: 45px;
+  height: 45px;
+  border-radius: 45px;
+
+  img {
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+  }
+}
